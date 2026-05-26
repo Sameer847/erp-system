@@ -2,8 +2,11 @@
 
 import { useState } from "react";
 import { supabase } from "@/lib/supabase";
+import { useRouter } from "next/navigation";
 
 export default function SignupPage() {
+
+    const router = useRouter();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -53,6 +56,21 @@ export default function SignupPage() {
       >
         Signup
       </button>
+
+      <p className="mt-4">
+
+  Already have an account?
+
+  <button
+    onClick={() =>
+      router.push("/login")
+    }
+    className="text-blue-500 ml-2"
+  >
+    Login
+  </button>
+
+</p>
 
     </div>
   );

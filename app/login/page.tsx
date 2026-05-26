@@ -61,6 +61,21 @@ export default function LoginPage() {
         Login
       </button>
 
+      <p className="mt-4">
+
+  Don&apos;t have an account?
+
+  <button
+    onClick={() =>
+      router.push("/signup")
+    }
+    className="text-blue-500 ml-2 underline"
+  >
+    Sign Up
+  </button>
+
+</p>
+
     </div>
   );
 }
